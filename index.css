@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height:100vh;
+    width: 100%;
+    background: url('./Images/Login_bg_pg.jpeg') no-repeat;
+    background-size: 100vw 100vh;
+}
+
+.log-logo{
+    text-align: center;
+    padding-top: 10px;
+    font-size: 30px;
+}
+
+strong{
+color: white;
+}
+
+.log-logo::first-letter {
+    color:blue;
+}
+
+strong>span{
+color: goldenrod;
+}
+
+section{
+    background-color:azure;
+    border-radius: 20px;
+    position: relative;
+}
+
+/* Contact Form */
+
+.loginpage {
+    background: #151923;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #393443;
+}
+
+.loginpage label {
+    display: block;
+    color: #eeeeee;
+    margin: 10px 0 8px;
+}
+
+.loginpage input{
+    width: 100%;
+    padding: 13px;
+    background: #080B14;
+    border: 1px solid #555;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.loginpage input:focus{
+    border-color: gold;
+}
+
+
+.loginpage button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+    background: linear-gradient(
+        90deg,
+        #D4AF37,
+        #FFD700
+    );
+    color: black;
+    font-weight: bold;
+    font-size: 10px;
+    border: none;   
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.loginpage button>a{
+    text-decoration: none;
+}
+
+
+.loginpage button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+
+p{
+    padding:10px 30px 10px;
+    color: white;
+}
+
+p>span{
+    color: goldenrod;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+
+/* Mobile screens */
+@media (max-width: 767.99px) {
+
+    body {
+        background-position: center;
+    }
+
+    section {
+        width: 70%;
+        left: 15%;
+        top: 10px;
+       height: auto;
+    }
+
+    .loginpage {
+        grid-template-rows: auto;
+    }
+
+    form{
+        grid-template-columns: 1fr;
+        padding: 10px 50px;
+        font-size: 12px;
+    }
+
+    input {
+        width: 80%;
+        padding: 5px;
+    }
+
+    p {
+        padding: 10px 15px 15px;
+        font-size: 12px;
+    }
+
+    button a{
+        margin: 10px auto 20px;
+         font-size: 15px;
+    }
+
+    .log-logo {
+        font-size: 25px;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 991.99px) {
+    section {
+        width: 40%;
+        left: 30%;
+        top: 30px;
+        height: auto;
+        }
+    button a{
+        margin: 10px auto 20px;
+         font-size: 15px;
+    }
+}
+
+
+@media (min-width: 992px) and (max-width: 1199.99px) {
+    section {
+        width: 40%;
+        left: 30%;
+        top: 30px;
+        height: auto;
+        }
+
+    button a{
+        margin: 10px auto 20px;
+         font-size: 15px;
+    }
+}
+
+/* medium screen */
+
+@media (min-width: 1200px) and (max-width: 1399.99px) {
+    section {
+        width: 40%;
+        left: 30%;
+        top: 30px;
+        height: auto;
+        }
+
+    button {
+        margin: 10px auto 20px;
+        }
+    
+    button a{
+        margin: 10px auto 20px;
+         font-size: 15px;
+    }
+    
+}
+
+@media (min-width: 1400px) {
+    section {
+        width: 30%;
+        height: auto;
+        }
+
+    button a{
+        margin: 10px auto 20px;
+         font-size: 15px;
+    }
+}
